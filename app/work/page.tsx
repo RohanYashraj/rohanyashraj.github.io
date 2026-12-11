@@ -6,7 +6,7 @@ import { Suspense } from "react"; // Import Suspense
 export const metadata: Metadata = {
   title: "Work & Projects | Dr. Rohan Yashraj Gupta, FIA, FIAI",
   description:
-    "Explore Dr. Rohan Yashraj Gupta, FIA, FIAI's projects, conference presentations, and research publications in actuarial science and data science.",
+    "Explore Dr. Rohan Yashraj Gupta, FIA, FIAI's projects, conference presentations, research publications, books and awards in actuarial science and data science.",
   keywords: [
     "Actuarial Projects",
     "Data Science Projects",

@@ -91,6 +91,45 @@ export const projects: WorkItemProps[] = [
 // Export Conference Presentations Data
 export const conferencePresentations: WorkItemProps[] = [
   {
+    id: "CP14",
+    title:
+      "Co-facilitator, Agentic AI Foundations for Educators (Faculty Development Programme)",
+    category: "Conference Presentation",
+    description:
+      "A 45-hour faculty development programme on agentic AI for actuarial educators from India and Nepal, run by SSSIA with the IFoA and launched alongside the IFoA India Conference.",
+    stack: ["SSSIA and Institute and Faculty of Actuaries", "New Delhi", "Dec 2026"],
+    image: projectTwo,
+    liveUrl: "",
+    githubUrl: "",
+  },
+  {
+    id: "CP15",
+    title: "Speaker at IAI Health Seminar 2026",
+    category: "Conference Presentation",
+    description:
+      "Presented agentic AI case studies for health insurance at the IAI Health Seminar in Mumbai.",
+    stack: ["Institute of Actuaries of India", "Mumbai", "Nov 2026"],
+    image: projectThree,
+    liveUrl: "",
+    githubUrl: "",
+  },
+  {
+    id: "CP16",
+    title:
+      "Facilitator, IFoA Workshop Series: AI for Actuaries, From Foundations to AI Agents",
+    category: "Conference Presentation",
+    description:
+      "A volunteer-led series of in-person workshops for actuaries covering AI and ML foundations, predictive modelling, generative AI and AI agents, with a group agentic AI case study. Six editions in Mumbai, Gurugram and Bengaluru between May and Sep 2026.",
+    stack: [
+      "Institute and Faculty of Actuaries",
+      "Mumbai, Gurugram and Bengaluru",
+      "2026",
+    ],
+    image: projectFour,
+    liveUrl: "",
+    githubUrl: "",
+  },
+  {
     id: "CP01",
     title: "Speaker at 24th Global Conference of Actuaries",
     category: "Conference Presentation",
@@ -232,6 +271,16 @@ export const conferencePresentations: WorkItemProps[] = [
 // Export Research Publications Data
 export const researchPublications: WorkItemProps[] = [
   {
+    id: "RP11",
+    title: "Agentic AI for Actuaries",
+    category: "Book",
+    description:
+      "A book on agentic AI for the actuarial profession, co-authored with Satya Sai Mudigonda. Released in December 2026 by current and past Presidents of the Institute of Actuaries of India.",
+    stack: ["ACTEX", "Dec 2026"],
+    liveUrl: "",
+    githubUrl: "",
+  },
+  {
     id: "RP01",
     title:
       "Using Interpretable Machine Learning Methods: An Application to Health Insurance Fraud Detection",
@@ -345,6 +394,31 @@ export const researchPublications: WorkItemProps[] = [
     stack: ["Intl. Journal of Sci. & Eng. Res.", "Mar 2019"],
     liveUrl:
       "https://www.citefactor.org/journal/pdf/A-Framework-for-Comprehensive-Fraud-Management-using-Actuarial-Techniques.pdf",
+    githubUrl: "",
+  },
+];
+
+// Export Awards & Recognition Data
+export const awardsRecognition: WorkItemProps[] = [
+  {
+    id: "AR01",
+    title: "Nominee, Volunteer of the Year, 2027 IFoA Volunteer Recognition Awards",
+    category: "Award",
+    description:
+      "Nominated in the Volunteer of the Year category of the IFoA Volunteer Recognition Awards. The awards will be presented in London on 10 Feb 2027.",
+    stack: ["Institute and Faculty of Actuaries", "Nov 2026"],
+    liveUrl: "",
+    githubUrl: "",
+  },
+  {
+    id: "AR02",
+    title:
+      "Winning Entry, CAS Ratemaking Call Paper Program: PRISM: Predictor and Indicator Sequential Monitoring for Anticipating Loss-Cost Trend Inflections",
+    category: "Award",
+    description:
+      "A covariate-driven Bayesian changepoint framework for spotting loss-cost trend inflections early. Co-authored with Satya Sai Sri Charan, Kasyap KVS, Arunachala Sivateja M and Satya Sai Mudigonda. To be presented at the CAS RPM Seminar in Indianapolis (15 to 17 Mar 2027) and published in the CAS Forum.",
+    stack: ["Casualty Actuarial Society", "2026"],
+    liveUrl: "",
     githubUrl: "",
   },
 ];
