@@ -16,7 +16,7 @@ import Link from "next/link";
 import { ArrowUpRight, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
 // Import icons for tabs
-import { FolderKanban, Presentation, FileText } from "lucide-react";
+import { FolderKanban, Presentation, FileText, Award } from "lucide-react";
 import { useSearchParams } from "next/navigation"; // Import useSearchParams
 
 // Import shared data
@@ -24,6 +24,7 @@ import {
   projects,
   conferencePresentations,
   researchPublications,
+  awardsRecognition,
   WorkItemProps,
 } from "@/data/workData"; // Adjust path if needed
 
@@ -311,6 +312,7 @@ export default function WorkClientContent() {
   const projectCount = projects.length;
   const presentationCount = conferencePresentations.length; // Use imported data
   const publicationCount = researchPublications.length;
+  const awardCount = awardsRecognition.length;
 
   // Sort presentations by date descending
   const sortedConferencePresentations = [...conferencePresentations].sort(
@@ -360,6 +362,15 @@ export default function WorkClientContent() {
                   Publications
                 </div>
               </TabsTrigger>
+              <TabsTrigger
+                value="recognition"
+                className="w-full py-2.5 bg-white/10 text-white data-[state=active]:bg-hoverColor hover:bg-lightSky/50 text-xs sm:text-sm"
+              >
+                <div className="flex items-center gap-1.5 md:gap-3">
+                  <Award className="w-4 h-4 md:h-5 md:w-5" />
+                  Recognition
+                </div>
+              </TabsTrigger>
             </TabsList>
 
             {/* Summary Cards Stack */}
@@ -399,6 +410,16 @@ export default function WorkClientContent() {
                   </p>
                 </CardContent>
               </Card>
+
+              {/* Recognition Card */}
+              <Card className="bg-bodyColour border-lightSky/20">
+                <CardContent className="p-4 flex flex-col items-center justify-center">
+                  <h3 className="text-md font-semibold text-lightSky mb-1">
+                    Recognition
+                  </h3>
+                  <p className="text-3xl font-bold text-white">{awardCount}</p>
+                </CardContent>
+              </Card>
             </div>
           </div>
 
@@ -423,6 +444,14 @@ export default function WorkClientContent() {
               <div>
                 {researchPublications.map((publication) => (
                   <PublicationItem key={publication.id} item={publication} />
+                ))}
+              </div>
+            </TabsContent>
+
+            <TabsContent value="recognition">
+              <div>
+                {awardsRecognition.map((award) => (
+                  <PublicationItem key={award.id} item={award} />
                 ))}
               </div>
             </TabsContent>
